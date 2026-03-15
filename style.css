@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  text-align: center;
+  overflow-x: hidden;
+  color: #333;
+}
+
+.container {
+  padding: 30px;
+  margin-top: 80px;
+}
+
+h1 {
+  font-size: 40px;
+  color: #e91e63;
+  margin-bottom: 20px;
+}
+
+.gift {
+  font-size: 80px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.gift:hover {
+  transform: scale(1.2);
+}
+
+.message {
+  font-size: 22px;
+  margin-top: 30px;
+  min-height: 80px;
+  padding: 10px;
+}
+
+.gallery {
+  display: none;
+  margin-top: 30px;
+}
+
+.gallery img {
+  width: 220px;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+video {
+  margin-top: 30px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 20px;
+  display: none;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #e91e63;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  .gallery img {
+    width: 90%;
+  }
+}

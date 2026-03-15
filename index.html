@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>هدية لماما ❤️</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>كل سنة وانتي طيبة يا ماما ❤️</h1>
+
+      <p>اضغطي على الهدية يا ماما 🎁</p>
+
+      <div class="gift" onclick="openGift()">🎁</div>
+
+      <div class="message" id="message"></div>
+
+      <div class="gallery" id="gallery">
+        <img src="img1.jpeg" />
+        <img src="img2.jpeg" />
+        <img src="img3.jpeg" />
+      </div>
+
+      <div class="controls">
+        <button onclick="playSong()">تشغيل الأغنية 🎵</button>
+        <button onclick="pauseSong()">ايقاف الأغنية ⏸</button>
+      </div>
+    </div>
+
+    <audio id="song" src="1583051726_tk.mp3"></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
